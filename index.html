@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Introdução css</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Introdução ao CSS</h1>
+        <hr>
+
+        <h2>1. HTML e CSS:Estrutura e Estilo</h2>
+        <p>
+            o HTML cria a estrutura da pagina (titulos, paragrafos,imagens),
+            enquanto o CSS define <b>como tudo vai aparecer</b> - cores,
+            fontes, tamanhos, bordas , espaçamento e posicionamento.
+        </p>
+
+        <div class="exemplo" style="padding: 10px; border: 1px solid #ccc">
+            <h3>HTML</h3>
+            <code>&lt;h1&gt;Teste 1&lt;/h1&gt;<br>&lt;p&gt;Teste 2.&lt;/p&gt;</code>
+            <h3>Css</h3>
+            <code>h1{color: blue; } <br> p {color: gray; }</code>
+        </div>
+
+
+        <p><b>Observação:</b> O navegador interpreta primeiro o HTML,
+            criando a estrutura da página,e depois aplica o CSS,
+            alterando a aparência visual</p>
+
+        <hr>
+
+        <h2>Como aplicar CSS</h2>
+        <p>Existem três maneiras d aplicar o CSS</p>
+        <h3>2.1. CSS Inline</h3>
+        <p>Você escreve o estilo direto na tag HTML usando o atributo
+            <code>style</code>
+        </p>
+        <code>&lt;p style='color:red;"&gt;Texto Vermelho&lt;/p&gt;</code>
+        <div class="exemplo" style="color:red;">Texto Vermelho utilizando CSS inline</div>
+        <p><b> Quando usar:</b> apenas para testes rapidos. Evite em projetos
+            grandes, por que dificuta a manutenção
+        </p>
+
+        <h3>2.2 CSS Interno</h3>
+        <p>Você coloca as regras dentro da tag
+            <code>&lt;style&gt;</code> no <code>$lt;head&gt;</code>
+            do HTML.
+        </p>
+
+        <div class="exemplo">
+            <code>
+                &ltstyle&gt; <br>
+                p {color: blue } <br>
+                &lt;/style&gt;
+            </code>
+            <p style="color:blue;">Texto azul utilizado CSS Interno</p>
+        </div>
+        <p><b>Quando usar:</b> Útil para páginas pequenas ou para testar
+            rapidamente sem criar arquivos extras</p>
+
+        <hr>
+
+        <h3>2.3 CSS Externo</h3>
+        <p>O estilo fica emumarquivo seperado, como <b>style.css</b>
+            Depois você vincula com <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>
+        </p>
+
+        <p>
+            É a forma mais organizada e usada em projetos reais, pois
+            mantém o código limpo e reutilizável.
+        </p>
+
+        <hr>
+
+        <h2>3. Sintaxe básica do CSS</h2>
+        <p>Uma regra CSS tem trêspartes:</p>
+        <ul>
+            <li><b>Seletor:</b> diz ao navegador quais elementos estilizar</li>
+            <li><b>Propriedade:</b> o que você quer mudar(coe, tamanho e etc...) </li>
+            <li><b>Valor:</b> o detalhe do estilo aplicado</li>
+        </ul>
+
+        <div class="exemplo">
+            <code>p { color:green; }</code>
+            <p style="color:green;">Texto verde aplicado com CSS</p>
+        </div>
+
+        <hr>
+
+        <h2>4. Seletores</h2>
+        <p> Seleciona os elementos que receberão estilos. </p>
+
+        <h3>4.1. Seletor por tag</h3>
+        <code>h1 { color:blue; } </code>
+        <h1 style="color:blue;"> Titulo afetado por seletor de tag</h1>
+
+        <h3>4.2. Seletor por Classe</h3>
+        <code> . destaque {background: yellow; }</code>
+        <div class="exemplo" style="background: yellow;">
+            Elemento com clese "destaque".
+        </div>
+
+        <h3>4.3 Selecionar por ID</h3>
+        <code>#importante { color: red; }</code>
+        <div class="exemplo" style="color: red;">
+            Elemento com id "importante."
+        </div>
+
+        <hr>
+
+        <h2>5.1 Propriedades de Texto</h2>
+        <P>Define a cor do texto</P>
+        <div class="exemplo" style="color: #1A9B9E;">Texto azul
+            com<code>color</code>.</div>
+
+        <h3>5.2. font-family</h3>
+        <p>Define a fonte usada. o navegador usa a primeira fonte disponivel
+            e, se não encontrar,passa pra proxima.</p>
+        <div class="exemplo" style="font-family:'Courier New',monospace;">
+            Fonte courier New Aplicada </div>
+
+
+
+        <h3>5.3 font-size</h3>
+        <p>Define o tamanho em pixels, em (em) ou porcentagem. pode aumentar ou diminuir a legibilidade.</p>
+        <div class="exemplo" style="font-size: 24px;">
+            Texto grande com <code>font-size 24px</code>
+        </div>
+
+        <h3>5.4. text-align</h3>
+        <p>controla o alinhaamento do texto: <code>left</code>,
+            <code>right</code>, <code>center</code>,<code>justfy</code>.
+        </p>
+        <div class="exemplo" style="text-align: center;">
+            Texto centralizado com <code>"text-aling: center;"</code>
+        </div>
+
+        <div class="exemplo" style="text-align: left;">
+            Texto ao lado esquerdo com <code>"text-aling: left;"</code>
+        </div>
+
+        <div class="exemplo" style="text-align: right;">
+            Texto ao lado direito com <code>"text-aling: right;"</code>
+        </div>
+
+        <div class="exemplo" style="text-align: justify;">
+            Texto justificado com <code>"text-aling: justify;"</code>
+        </div>
+
+
+        <hr>
+
+        <h2>6. background</h2>
+        <p>Define a cor ou imagem de fundo de um elemento. pode melhorar
+            a aparencia ou destacar seçõesimportantes.
+        </p>
+        <div class="exemplo" style="background: lightblue;
+padding: 10px">fundo azul claro aplicado com <code>background</code></div>
+
+        <hr>
+
+        <h2>7. Largura e altura</h2>
+        <p>comtrolam o tamanho de um elemento. valores podem ser em pixels,
+            %, ou em rem
+        </p>
+        <div class="exemplo" style="width: 200px; height:100px;
+ background: #e0f7f7;">largura de 200px e altura de 100px</div>
+
+        <hr>
+
+        <h2>8. Bordas e cantos arredondados</h2>
+        <p>As bordas definem limites visuais. Voce pode escolher cor,
+            estilo e largura
+        </p>
+
+        <h3>8.1 border</h3>
+        <div class="exemplo" style="border: 4px dashed red; padding: 10px;">
+            borda vermelha tracejada
+        </div>
+
+        <h3>8.2. border-radius</h3>
+        <p>Arredonda os cantos de uma borda. Idealpara cartões; botôes e
+            elementos visuais suaves</p>
+
+        <div class="exemplo" style="border: 2px solid #333;
+      border-radius: 15px; padding: 20px;">
+            Borda arredondada com <code>border-radius: 15px;</code>
+        </div>
+
+        <hr>
+
+        <h2>9. Box Model</h2>
+        <p>Todo elemento HTML é uma "caixa" com quatro camadas</p>
+        <ul>
+            <li><b>Content: </b> o conteúdo (texto, imagem, video)</li>
+            <li><b>Padding: </b>espaço interno entre conteúdo e borda</li>
+            <li><b>Border: </b> borda ao redor do padding</li>
+            <li><b>Margin: </b>espaço externo que separa a caixa de outros elementos</li>
+        </ul>
+
+
+        <img src="img/margin_padding.jpg">
+
+        <h3>9.1 margin</h3>
+        <p>define o espaço externo. pode ser individual
+            (top,bottom left, rigth)
+        </p>
+        <div class="exemplo" style="margin: 30px; background: #eef;">
+            Margem externa de 30px
+        </div>
+
+
+
+        <h3>9.2 padding</h3>
+        <p>define o expaço interno entreo conteudo e a borda.
+            facilita a leitura e evita que o conteudo fique colado na borda.
+        </p>
+        <div class="exemplo" style="padding: 30px; background: #eef;">
+            Padding interno de 30px
+        </div>
+
+
+        <h3>9.3. Combinando (border, margin e padding)</h3>
+        <p>Você pode ajustar padding, border e margin juntos para criar layouts</p>
+        <div class="exemplo" style="padding: 20px; border:2px solid #333;
+         margin:20px; background: #fff;">
+        Content + Padding + Border +Margin = Box completa
+        </div>
+
+
+
+    </div>
+</body>
+
+</html>
